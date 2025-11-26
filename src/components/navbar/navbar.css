@@ -2,13 +2,23 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #333;
-  color: #fff;
+  background-color: var(--background-color);
+  color: var(--primary-text-color);
   padding: 1rem;
+  font-family: monospace;
+  font-weight: 100;
+  font-size: large;
+  font-weight: bolder;
+}
+
+.logo-image {
+  width: 10vmin;
+  height: 10vmin;
 }
 
 .navbar-left a {
-  color: #fff;
+  /* color: #fff; */
+  color: var(--primary-text-color);
   text-decoration: none;
 }
 
@@ -18,7 +28,8 @@
 }
 
 .navbar-right a {
-  color: #fff;
+  /* color: #fff; */
+  color: var(--primary-text-color);
   text-decoration: none;
 }
 
