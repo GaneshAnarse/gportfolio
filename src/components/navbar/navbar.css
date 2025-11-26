@@ -4,16 +4,10 @@
   align-items: center;
   background-color: var(--background-color);
   color: var(--primary-text-color);
-  padding: 1rem;
-  font-family: monospace;
-  font-weight: 100;
-  font-size: large;
-  font-weight: bolder;
-}
-
-.logo-image {
-  width: 10vmin;
-  height: 10vmin;
+  padding: 2%;
+  padding-left: 5%;
+  padding-right: 5%;
+  margin: 0.5%;
 }
 
 .navbar-left a {
@@ -36,4 +30,5 @@
 .navbar-right li {
   margin-right: 1rem;
   display: inline;
+  text-decoration: none;
 }

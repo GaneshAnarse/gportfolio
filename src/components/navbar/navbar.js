@@ -2,7 +2,7 @@ import React from "react";
 import "./navbar.css";
 // import mylogo from "../../assets/g-png.png";
 
-function Navbar() {
+function Navbar({ children}) {
   return (
     <nav id="navbar" className="navbar">
       <div className="navbar-left">
@@ -26,6 +26,9 @@ function Navbar() {
           </li>
           <li>
             <a href="/contact">Contact</a>
+          </li>
+          <li>
+            {children}
           </li>
         </ul>
       </div>

@@ -1,25 +1,28 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    /* font-family: Arial, Helvetica, sans-serif; */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+  font-size: large;
+  font-weight: normal;
+  font-style: normal;
+  font-variant: normal;
 }
 
 :root {
-  --background-color:#FFFBDA;
-  --foreground-color: #FFEC9E;
-  --primary-text-color: #ED9455;
-  --secondary-text-color: #ED9455;
-  --toggle-fg: #ED9455;
-  --toggle-bg: #FFBB70;
+  --background-color: #fffbda;
+  --foreground-color: #ffec9e;
+  --primary-text-color: #ed9455;
+  --secondary-text-color: #ed9455;
+  --toggle-fg: #ed9455;
+  --toggle-bg: #ffbb70;
 }
 
 [data-theme="dark"] {
-  --background-color: #1A120B;
-  --foreground-color: #3C2A21;
-  --primary-text-color: #E5E5CB;
-  --secondary-text-color: #E5E5CB;
-  --toggle-fg: #1A120B;
-  --toggle-bg: #3C2A21;
+  --background-color: #1a120b;
+  --foreground-color: #3c2a21;
+  --primary-text-color: #e5e5cb;
+  --secondary-text-color: #e5e5cb;
+  --toggle-fg: #1a120b;
+  --toggle-bg: #3c2a21;
 }
-

@@ -5,14 +5,3 @@
   flex-direction: column;
   background-color: var(--background-color);
 }
-
-.header {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  flex-direction: row;
-}
-
-.header > *:last-child {
-  margin-left: auto; /* pushes toggle to the right neatly */
-}
