@@ -1,15 +1,26 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import "./main.css";
 import Navbar from "../navbar/navbar";
 import Toggle from "../toggle/toggle";
-import "./main.css";
+import About from "../about/about"
+import { getItem, setItem } from "../../utils/localStorage"
 
 function App() {
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(() => {
+    const savedTheme = getItem('isDark');
+    return Boolean(savedTheme) || false
+  });
+
+  useEffect(() => {
+    setItem('isDark', isDark)
+  }, [isDark])
+
   return (
     <div className="main" data-theme={isDark ? "dark" : "light"}>
       <Navbar>
         <Toggle isCheck={isDark} handleChange={() => setIsDark(!isDark)} />
       </Navbar>
+      <About></About>
     </div>
   );
 }

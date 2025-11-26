@@ -7,7 +7,7 @@ function Navbar({ children}) {
     <nav id="navbar" className="navbar">
       <div className="navbar-left">
         <a href="/">
-          <h2>ganesh.anarse</h2>
+          <h2>Ganesh Anarse</h2>
         </a>
       </div>
       <div className="navbar-right">
