@@ -18,7 +18,7 @@ function App() {
   return (
     <div className="main" data-theme={isDark ? "dark" : "light"}>
       <Navbar>
-        <Toggle isCheck={isDark} handleChange={() => setIsDark(!isDark)} />
+        <Toggle isChecked={isDark} handleChange={() => setIsDark(!isDark)} />
       </Navbar>
       <About></About>
     </div>

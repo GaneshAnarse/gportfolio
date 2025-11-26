@@ -5,6 +5,7 @@
 }
 
 .toggle {
+  display: contents;
   visibility: hidden;
 }
 
