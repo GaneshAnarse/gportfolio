@@ -21,7 +21,8 @@
   width: 2em;
   border-radius: 1em;
   margin-right: 0.5em;
-  background-color: white;
+  background-color: var(--toggle-bg);
+  transition: background-color 250ms ease-in-out;
 }
 
 .switch::after {
@@ -29,11 +30,13 @@
   height: 0.8em;
   width: 0.8em;
   border-radius: 1em;
-  background-color: black;
+  background-color: var(--toggle-fg);
   position: absolute;
   margin-left: 0.2em;
+  transition: background-color 250ms ease-in-out;
 }
 
 .toggle:checked + .switch::after {
   transform: translateX(100%);
+  transition: background-color 250ms ease-in-out;
 }

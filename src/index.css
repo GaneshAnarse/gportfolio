@@ -7,15 +7,16 @@
   font-weight: normal;
   font-style: normal;
   font-variant: normal;
+  transition: background-color 250ms ease-in-out;
 }
 
 :root {
   --background-color: #fffbda;
   --foreground-color: #ffec9e;
-  --primary-text-color: #ed9455;
+  --primary-text-color: #ec8840;
   --secondary-text-color: #ed9455;
-  --toggle-fg: #ed9455;
-  --toggle-bg: #ffbb70;
+  --toggle-fg: #f79651;
+  --toggle-bg: #fec98f;
 }
 
 [data-theme="dark"] {
@@ -23,6 +24,6 @@
   --foreground-color: #3c2a21;
   --primary-text-color: #e5e5cb;
   --secondary-text-color: #e5e5cb;
-  --toggle-fg: #1a120b;
-  --toggle-bg: #3c2a21;
+  --toggle-fg: #2c1f13;
+  --toggle-bg: #483328;
 }
