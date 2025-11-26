@@ -9,7 +9,7 @@ function toggle({handleChange, isChecked}) {
                 className="toggle"
                 onChange={handleChange}
                 checked={isChecked}></input>
-            <label htmlFor="check" className="switch">Dark mode</label>
+            <label htmlFor="check" className="switch">Theme</label>
         </div>
     );
 }
