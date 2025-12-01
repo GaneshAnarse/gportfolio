@@ -5,7 +5,7 @@ function Skills() {
   const skills = [
     {
       category: "Languages & Tools",
-      items: "Golang, Python, BASH, Java, SQL, Makefiles, Git",
+      items: "Golang, Python, BASH, Java, SQL, Makefiles, Git"
     },
     {
       category: "Cloud Platforms",
@@ -33,7 +33,6 @@ function Skills() {
   return (
     <section id="skills" className="skills-section container py-5 col-lg-8">
       <h2 className="section-header">My skills /</h2>
-
       <div className="table-responsive">
         <table className="table skills-table">
           <thead>
@@ -45,8 +44,16 @@ function Skills() {
           <tbody>
             {skills.map((row) => (
               <tr key={row.category}>
-                <td className="fw-semibold">{row.category}</td>
-                <td>{row.items}</td>
+                <td className="">{row.category}</td>
+                <td>{
+                  row.items.split(", ").map((item, index) => (
+                    <span key={index} className="skill-item">
+                      {item}
+                      {index < row.items.split(", ").length - 1 && ", "}
+                    </span>
+                  ))
+                  }
+                </td>
               </tr>
             ))}
           </tbody>
